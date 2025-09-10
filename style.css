@@ -1,0 +1,151 @@
+* {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #140909;
+  color: white;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li {
+  margin: 0 10px;
+}
+
+header nav ul li a {
+  color: rgb(222, 78, 78);
+  text-decoration: none;
+}
+
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.intro {
+  background: #544d4d;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.intro span {
+  color: #0d6b9e;
+}
+
+.about {
+  text-align: center;
+  padding: 2rem;
+}
+
+.about img {
+  border-radius: 50%;
+  margin: 1rem 0;
+}
+
+.skills {
+  background: #4fbcee;
+  padding: 2rem;
+}
+
+.skills ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.skills li {
+  margin: 10px;
+  background: #0077b6;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+.projects {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project {
+  background: #8b6868;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.project img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+.resume {
+  text-align: center;
+  padding: 2rem;
+}
+
+.resume .btn {
+  background: #0077b6;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.resume .btn:hover {
+  background: #023e8a;
+}
+
+.contact {
+  background: #90abf5;
+  text-align: center;
+  padding: 2rem;
+}
+
+footer {
+  text-align: center;
+  background: #333;
+  color: white;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+  
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skills ul {
+    flex-direction: column;
+  }
+}
